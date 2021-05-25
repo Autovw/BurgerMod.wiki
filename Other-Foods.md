@@ -6,7 +6,7 @@ Cheese can be used as an ingredient to craft a Burger.
 
 Cooked Chicken Nugget can be crafted from Cooked Chicken and can also be given to a wolf.
 
-For crafting recipes see: Crafting Recipes
+For crafting recipes see: [Crafting Recipes](https://github.com/Autovw/BurgerMod/wiki/Crafting-Recipes)
 
 ***
 

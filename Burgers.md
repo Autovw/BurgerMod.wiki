@@ -9,7 +9,7 @@ Every burger comes in 2 variants:
 
 Both variants give the same hunger & saturation.
 
-For crafting recipes see: Crafting Recipes
+For crafting recipes see: [Crafting Recipes](https://github.com/Autovw/BurgerMod/wiki/Crafting-Recipes)
 
 ***
 

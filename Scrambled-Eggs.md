@@ -6,7 +6,7 @@ In order to get Fried Scrambled Egg you need to fry/cook a Raw Scrambled Egg usi
 
 Fried Scrambled Egg can be used as an ingredient to craft a Burger. Fried Scrambled Egg can also be given to a wolf.
 
-For crafting recipes see: Crafting Recipes
+For crafting recipes see: [Crafting Recipes](https://github.com/Autovw/BurgerMod/wiki/Crafting-Recipes)
 
 ***
 

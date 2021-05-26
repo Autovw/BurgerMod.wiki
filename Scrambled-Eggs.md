@@ -12,7 +12,7 @@ For crafting recipes see: [Crafting Recipes](https://github.com/Autovw/BurgerMod
 
 Advanced list of Scrambled Egg:
 
-|Name               |Item ID            |Icon|Food points|Saturation ratio|Effect(s)           |Notes|
-|-------------------|-------------------|----|-----------|----------------|--------------------|-----|
-|Raw Scrambled Egg  |scrambled_egg      |    |1          |0.2             |Poison for 8 seconds|     |
-|Fried Scrambled Egg|fried_scrambled_egg|    |2          |1.2             |None                |     |
+|Name               |Item ID            |Icon|Food points|Saturation ratio|Effect(s)           |
+|-------------------|-------------------|----|-----------|----------------|--------------------|
+|Raw Scrambled Egg  |scrambled_egg      |    |1          |0.2             |Poison for 8 seconds|
+|Fried Scrambled Egg|fried_scrambled_egg|    |2          |1.2             |None                |

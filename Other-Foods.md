@@ -12,7 +12,7 @@ For crafting recipes see: [Crafting Recipes](https://github.com/Autovw/BurgerMod
 
 Advanced list of Burgers:
 
-|Name                 |Item ID              |Icon|Food points|Saturation ratio|Effect(s)|
-|---------------------|---------------------|----|-----------|----------------|---------|
-|Cheese               |cheese               |    |2          |1.2             |None     |
-|Cooked Chicken Nugget|cooked_chicken_nugget|    |1          |1.2             |None     |
+|Name                 |Item ID              |Icon                                               |Food points|Saturation ratio|Effect(s)|
+|---------------------|---------------------|---------------------------------------------------|-----------|----------------|---------|
+|Cheese               |cheese               |![Cheese](https://i.postimg.cc/j2hLjzG0/cheese.png)|2          |1.2             |None     |
+|Cooked Chicken Nugget|cooked_chicken_nugget|![Nugget](https://i.postimg.cc/nVKyLdw9/cooked-chicken-nugget.png)|1          |1.2             |None     |

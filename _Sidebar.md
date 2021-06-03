@@ -10,3 +10,4 @@ Everything you need to know
 
 Development
 * [Developing](https://github.com/Autovw/BurgerMod/wiki/Developing)
+* [Translations](https://github.com/Autovw/BurgerMod/wiki/Translations)

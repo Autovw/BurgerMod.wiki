@@ -1,4 +1,4 @@
-As of version 1.5.0 the Burger Mods adds in these burgers:
+As of version 1.6.0 the Burger Mods adds in these burgers:
 
 Meat Burgers:
 * Beef Burger

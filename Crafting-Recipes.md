@@ -15,4 +15,4 @@
 <img src="https://i.postimg.cc/2jT7hjRc/recipe-cooked-chicken-nugget.png" alt="Recipe Cheese" width="300"/>
 
 
-#### Updated as of Burger Mod 1.5.0
+#### Updated as of Burger Mod 1.6.0

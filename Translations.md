@@ -13,7 +13,7 @@ Make sure your translation matches the correct ID. These ID's can be found [here
 
 The translations in the mod are stored in: ``resources/assets/burgermod/lang/``
 
-This is the ``en_us.json`` language file as of version 1.5.0:
+This is the ``en_us.json`` language file as of version 1.6.0:
 ```json
 {
   "item.burgermod.burger": "§dBurger",

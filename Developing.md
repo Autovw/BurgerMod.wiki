@@ -3,7 +3,7 @@
 This is a short guide for mod developers.
 For example: If you want to test compatibility, create an add-on etc.
 
-First we need to add some code to the ``build.gradle``
+First, we will need to add some code to the ``build.gradle``
 ```gradle
 repositories {
     maven {
@@ -37,4 +37,6 @@ When creating an add-on for the Burger Mod you will also need to add some code t
 
 More information about the ``mods.toml`` can be found [here!](https://mcforge.readthedocs.io/en/latest/gettingstarted/structuring/)
 
-#### The source code of the mod can be found [here!](https://github.com/Autovw/BurgerMod)
+###### Note: ``mods.toml`` files were introduced in 1.13, for 1.12 you'll need to use a ``mcmod.info`` file instead.
+
+#### The source code of the mod can be viewed [here!](https://github.com/Autovw/BurgerMod)

@@ -9,5 +9,6 @@ Everything you need to know
 * [Other Foods](https://github.com/Autovw/BurgerMod/wiki/Other-Foods)
 
 Development
+* [Datapack](https://github.com/Autovw/BurgerMod/wiki/Datapack)
 * [Developing](https://github.com/Autovw/BurgerMod/wiki/Developing)
 * [Translations](https://github.com/Autovw/BurgerMod/wiki/Translations)

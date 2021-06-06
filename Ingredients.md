@@ -13,7 +13,7 @@ For crafting recipes see: [Crafting Recipes](https://github.com/Autovw/BurgerMod
 
 ***
 
-Advanced list of Scrambled Egg:
+Advanced list of Ingredients:
 
 |Name               |Item ID            |Icon                                                   |Food points|Saturation ratio|Effect(s)           |
 |-------------------|-------------------|-------------------------------------------------------|-----------|----------------|--------------------|

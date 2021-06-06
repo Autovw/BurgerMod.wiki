@@ -1,10 +1,13 @@
-The Burger Mod also adds in Scrambled Eggs.
+The Burger Mod adds in ingredients needed to different types of [Burgers](https://github.com/Autovw/BurgerMod/wiki/Burgers):
 * Raw Scrambled Egg
 * Fried Scrambled Egg
+* Cheese
 
 In order to get Fried Scrambled Egg you need to fry/cook a Raw Scrambled Egg using a Furnace / Smoker / Campfire.
 
-Fried Scrambled Egg can be used as an ingredient to craft a Burger. Fried Scrambled Egg can also be given to a wolf.
+Fried Scrambled Egg can be used as an ingredient to craft an Egg Burger. Fried Scrambled Egg can also be given to a wolf.
+
+Cheese can be used as an ingredient to craft a Cheese Burger.
 
 For crafting recipes see: [Crafting Recipes](https://github.com/Autovw/BurgerMod/wiki/Crafting-Recipes)
 
@@ -14,5 +17,6 @@ Advanced list of Scrambled Egg:
 
 |Name               |Item ID            |Icon                                                   |Food points|Saturation ratio|Effect(s)           |
 |-------------------|-------------------|-------------------------------------------------------|-----------|----------------|--------------------|
-|Raw Scrambled Egg  |scrambled_egg      |![Raw](https://i.postimg.cc/5yJX1PKS/scrambled-egg.png)|1          |0.2             |Poison for 8 seconds|
+|Cheese             |cheese             |![Cheese](https://i.postimg.cc/j2hLjzG0/cheese.png)    |2          |1.2             |None                |
 |Fried Scrambled Egg|fried_scrambled_egg|![Fried](https://i.postimg.cc/3Jnk5FX2/fried-scrambled-egg.png)|2          |1.2             |None                |
+|Raw Scrambled Egg  |scrambled_egg      |![Raw](https://i.postimg.cc/5yJX1PKS/scrambled-egg.png)|1          |0.2             |Poison for 8 seconds|

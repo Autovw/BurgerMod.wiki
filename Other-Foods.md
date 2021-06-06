@@ -7,7 +7,7 @@ For crafting recipes see: [Crafting Recipes](https://github.com/Autovw/BurgerMod
 
 ***
 
-Advanced list of Burgers:
+Advanced list of Other Foods:
 
 |Name                 |Item ID              |Icon                                               |Food points|Saturation ratio|Effect(s)|
 |---------------------|---------------------|---------------------------------------------------|-----------|----------------|---------|

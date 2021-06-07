@@ -11,11 +11,17 @@ If you don't know how to create a datapack I recommend watching [this tutorial b
 The datapack I created is called ``exampledatapack``.
 So keep in mind to change ``exampledatapack`` to whatever namespace you're going to use.
 
+***
+
 #### Step 1:
 Go into the ``datapacks`` folder of your world, and create a new folder with the name of your datapack.
 
+***
+
 #### Step 2:
 Open the folder you've just created in Visual Studio Code (or whatever program you're using).
+
+***
 
 #### Step 3:
 Create a new file called ``pack.mcmeta`` and copy/paste to code below.
@@ -31,6 +37,8 @@ The ``pack_format`` for Minecraft version _1.15 - 1.16.1_ is ``5``, _1.16.2 - 1.
 
 You can change ``Example Datapack`` to whatever you like.
 
+***
+
 #### Step 4:
 Inside the folder you've just created, create a new folder called ``data``.
 
@@ -38,6 +46,8 @@ Within the ``data`` folder, create 3 new folders:
 * ``burgermod``
 * ``exampledatapack`` _Note: make sure to use your own namespace!_
 * ``minecraft``
+
+***
 
 #### Step 5:
 Go into the ``minecraft`` folder, and create a new folder called ``tags``.
@@ -65,6 +75,8 @@ Inside ``functions`` create 2 new files and copy/paste the code.
 
 _Note: Again, make sure to use your own namespace instead of_ ``exampledatapack``_._
 
+***
+
 #### Step 6:
 Now go back into your ``data`` folder. Then go into ``exampledatapack`` (namespace) and create a new file and copy/paste the code.
 * ``load.mcfunction``
@@ -74,6 +86,8 @@ tellraw @a [{"text":"[Datapack]"},{"text":" Example Datapack has been enabled","
 ```
 
 Whatever is inside this file will be executed when the ``/reload`` command is executed.
+
+***
 
 #### Step 7: Crafting Recipes:
 Go back into your ``data`` folder, then go into the ``burgermod`` folder and create a ``recipes`` folder.
@@ -115,6 +129,8 @@ As an example I changed ``minecraft:bread`` to ``minecraft:wheat`` and increased
 
 Don't want to write these ``.JSON`` files? Use [this generator for crafting recipes instead](https://crafting.thedestruc7i0n.ca)!
 
+***
+
 #### Step 8: Advancements Recipes:
 Go back into the ``burgermod`` folder and create a new folder called ``advancements`` inside.
 
@@ -124,11 +140,14 @@ You can find the files inside this folder [here!](https://github.com/Autovw/Burg
 
 When overwriting an advancement recipe make sure to use the exact same names.
 
+***
+
 #### Step 9: Loading the datapack in the game:
 What's so cool about datapacks is that you can work on it while also being in the game. Make sure all of the files are correctly saved and use the ``/reload`` command to apply the changes to the game.
 
+***
 
-##### And... That should be it!
+#### And... That should be it!
 
 There are so many other things you can do with datapacks, but I can't make a tutorial on all of them of course.
 

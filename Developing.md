@@ -23,6 +23,8 @@ dependencies {
 
 More information about adding a Cursemaven project to the ``build.gradle`` can be found [here!](https://www.cursemaven.com)
 
+***
+
 When creating an add-on for the Burger Mod you will also need to add some code to your ``mods.toml``
 ```toml
 [[dependencies.<your_mod_id>]]
@@ -38,5 +40,7 @@ When creating an add-on for the Burger Mod you will also need to add some code t
 More information about the ``mods.toml`` can be found [here!](https://mcforge.readthedocs.io/en/latest/gettingstarted/structuring/)
 
 ###### Note: ``mods.toml`` files were introduced in 1.13, for 1.12 you'll need to use a ``mcmod.info`` file instead.
+
+***
 
 #### The source code of the mod can be viewed [here!](https://github.com/Autovw/BurgerMod)

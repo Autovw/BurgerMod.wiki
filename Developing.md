@@ -11,10 +11,11 @@ repositories {
     }
 }
 
-//file_id
-//1.6.0-1.16.4: 3336591
-//1.6.0-1.15.2: 3336589
-//1.6.0-1.12.2: 3336587
+// file_id
+// 2.0.0-1.16.5: 3343296 (Uses Official Mojang Mappings)
+// 1.6.0-1.16.4: 3336591 (Uses MCP Mappings)
+// 1.6.0-1.15.2: 3336589
+// 1.6.0-1.12.2: 3336587
 
 dependencies {
     compile fg.deobf('curse.maven:burgermod-483758:<file_id>')
@@ -31,7 +32,7 @@ When creating an add-on for the Burger Mod you will also need to add some code t
     modId="burgermod"
     mandatory=true #or false
     #minimum and maximum version of the Burger Mod needed.
-    versionRange="[1.6.0,)"
+    versionRange="[2.0.0,)"
     #if you want the Burger Mod to be loaded before/after your mod change "NONE" to "BEFORE" or "AFTER"
     ordering="NONE"
     side="BOTH"

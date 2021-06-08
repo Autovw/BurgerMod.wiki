@@ -1,8 +1,12 @@
-![Banner](https://i.postimg.cc/hGTLW7Hh/background-burgermod.png)
+![Banner](https://i.postimg.cc/xdPcMj9W/background-burgermod-2-0-bricks.png)
 
-# Welcome to the official Burger Mod wiki!
+# Welcome to the official Burger Mod Wiki!
 
 Read everything you need to know about the Burger Mod here!
+
+Select pages in the sidebar of the Wiki.
+
+![Break](https://i.postimg.cc/J0dGdpgm/break.png)
 
 |The Burger Mod is currently available for:|
 |------------------------------------------|
@@ -13,11 +17,13 @@ Read everything you need to know about the Burger Mod here!
 
 ###### Note: Burger Mod is Forge only and I have no plans on bringing it to Fabric.
 
-### Official download sources:
+![Break](https://i.postimg.cc/J0dGdpgm/break.png)
+### 💾 Official download sources:
 ##### These are te only official download sources, do _not_ trust any other download sources.
 * #### [Download the mod on CurseForge!](https://www.curseforge.com/minecraft/mc-mods/autovws-burger-mod)
 * #### [Download the mod on GitHub!](https://github.com/Autovw/BurgerMod/releases)
 
+![Break](https://i.postimg.cc/J0dGdpgm/break.png)
 ##### Supported mods
 [Catalogue by MrCrayfish (CurseForge)](https://www.curseforge.com/minecraft/mc-mods/catalogue)
 

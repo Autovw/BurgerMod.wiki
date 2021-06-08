@@ -13,16 +13,15 @@ Make sure your translation matches the correct ID. These ID's can be found [here
 
 The translations in the mod are stored in: ``resources/assets/burgermod/lang/``
 
-This is the ``en_us.json`` language file as of version 1.6.0:
+This is the ``en_us.json`` language file as of version 2.0.0:
 ```json
 {
-  "item.burgermod.burger": "§dBurger",
-  "item.burgermod.beef_burger": "Beef Burger",
-  "item.burgermod.pork_burger": "Pork Burger",
-  "item.burgermod.mutton_burger": "Mutton Burger",
-  "item.burgermod.chicken_burger": "Chicken Burger",
-  "item.burgermod.salmon_burger": "Salmon Burger",
-  "item.burgermod.cod_burger": "Cod Burger",
+  "item.burgermod.beef_burger": "Beef Burger with Egg",
+  "item.burgermod.pork_burger": "Pork Burger with Egg",
+  "item.burgermod.mutton_burger": "Mutton Burger with Egg",
+  "item.burgermod.chicken_burger": "Chicken Burger with Egg",
+  "item.burgermod.salmon_burger": "Salmon Burger with Egg",
+  "item.burgermod.cod_burger": "Cod Burger with Egg",
 
   "item.burgermod.beef_cheese_burger": "Beef Burger with Cheese",
   "item.burgermod.pork_cheese_burger": "Pork Burger with Cheese",
@@ -31,11 +30,24 @@ This is the ``en_us.json`` language file as of version 1.6.0:
   "item.burgermod.salmon_cheese_burger": "Salmon Burger with Cheese",
   "item.burgermod.cod_cheese_burger": "Cod Burger with Cheese",
 
+  "item.burgermod.beef_champignon_burger": "Beef Burger with Champignons",
+  "item.burgermod.pork_champignon_burger": "Pork Burger with Champignons",
+  "item.burgermod.mutton_champignon_burger": "Mutton Burger with Champignons",
+  "item.burgermod.chicken_champignon_burger": "Chicken Burger with Champignons",
+  "item.burgermod.salmon_champignon_burger": "Salmon Burger with Champignons",
+  "item.burgermod.cod_champignon_burger": "Cod Burger with Champignons",
+
   "item.burgermod.scrambled_egg": "Raw Scrambled Egg",
   "item.burgermod.fried_scrambled_egg": "Fried Scrambled Egg",
 
+  "item.burgermod.raw_champignons": "Raw Champignons",
+  "item.burgermod.cooked_champignons": "Cooked Champignons",
+
+  "item.burgermod.cheese": "Cheese",
   "item.burgermod.cooked_chicken_nugget": "Cooked Chicken Nugget",
-  "item.burgermod.cheese": "Cheese"
+  "item.burgermod.fries": "Fries",
+
+  "itemGroup.burgermod_group": "Burger Mod"
 }
 ```
 

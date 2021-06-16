@@ -6,7 +6,7 @@ Step 1:
 * [Download](https://www.curseforge.com/minecraft/mc-mods/autovws-burger-mod/files) the Burger Mod for the version of Minecraft you want to play on.
 
 Step 2:
-* [Download](https://files.minecraftforge.net/net/minecraftforge/forge/) and install Forge for the version of Minecraft you wan't to play on. After you've installed Forge, go to the Minecraft Launcher, create a new profile/installation and select the version of Forge you've installed.
+* [Download](https://files.minecraftforge.net/net/minecraftforge/forge/) and install Forge (double-click the ``.jar``) for the version of Minecraft you wan't to play on. After you've installed Forge, go to the Minecraft Launcher and launch the game using a Forge profile. Run Minecraft with Forge atleast once to generate the ``mods`` folder.
 
 Step 3:
 * Place the ``burgermod-{mod_version}-{mc_version}.jar`` in your mods folder. The mods folder can be found here: ``C:\Users\{USER}\AppData\Roaming\.minecraft\mods`` 

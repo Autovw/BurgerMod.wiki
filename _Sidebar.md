@@ -11,4 +11,5 @@ Everything you need to know
 Development
 * [Datapack](https://github.com/Autovw/BurgerMod/wiki/Datapack)
 * [Developing](https://github.com/Autovw/BurgerMod/wiki/Developing)
+  * [List of versions](https://github.com/Autovw/BurgerMod/wiki/List-of-versions)
 * [Translations](https://github.com/Autovw/BurgerMod/wiki/Translations)

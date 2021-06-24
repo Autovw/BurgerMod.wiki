@@ -5,6 +5,7 @@ Getting started
 Everything you need to know
 * [Crafting Recipes](https://github.com/Autovw/BurgerMod/wiki/Crafting-Recipes)
 * [Burgers](https://github.com/Autovw/BurgerMod/wiki/Burgers)
+  * [Golden Burgers](https://github.com/Autovw/BurgerMod/wiki/Golden-Burgers)
 * [Ingredients](https://github.com/Autovw/BurgerMod/wiki/Ingredients)
 * [Other Foods](https://github.com/Autovw/BurgerMod/wiki/Other-Foods)
 

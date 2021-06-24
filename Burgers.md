@@ -1,4 +1,4 @@
-As of version 2.0.0 the Burger Mods adds in these burgers:
+As of version 2.2.0 the Burger Mods adds in these burgers:
 
 Meat Burgers:
 * Beef Burger
@@ -16,6 +16,8 @@ Every burger comes in 3 variants: (See [Ingredients](https://github.com/Autovw/B
 * Champignons variant
 
 Both variants give the same hunger & saturation.
+
+All Burgers come also in a [Golden Burger](https://github.com/Autovw/BurgerMod/wiki/Golden-Burgers) variant, read more about [Golden Burgers here](https://github.com/Autovw/BurgerMod/wiki/Golden-Burgers)!
 
 For crafting recipes see: [Crafting Recipes](https://github.com/Autovw/BurgerMod/wiki/Crafting-Recipes)
 

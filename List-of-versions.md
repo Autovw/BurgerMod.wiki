@@ -1,0 +1,168 @@
+## List of Burger Mod versions
+
+_Listed from the newest version to the oldest version_
+
+#### Burger Mod 2.2.0
+Changelog:
+````markdown
++ Added Golden Burgers.
++ Expanded the tags system.
+````
+
+Available Minecraft versions + file-id:
+````json
+1.16.3 / 1.16.4 / 1.16.5: 3363013
+````
+
+***
+
+#### Burger Mod 2.1.0
+Changelog:
+````markdown
++ Added some tags to support foods from other mods.
+````
+
+Available Minecraft versions + file-id:
+````json
+1.16.3 / 1.16.4 / 1.16.5: 3352702
+````
+
+***
+
+#### Burger Mod 2.0.0
+Changelog:
+````markdown
++ Added Champignons.
++ Added Champignon Burgers.
++ Added Fries.
++ Added Burger Mod creative tab.
++ Added new logo/banner.
+````
+
+Available Minecraft versions + file-id:
+````json
+1.16.3 / 1.16.4 / 1.16.5: 3343296
+````
+
+***
+
+#### Burger Mod 1.6.0
+Changelog:
+````markdown
+* Added "update json url".
+* Fixed support for Catalogue and Configured on newer versions.
+````
+
+Available Minecraft versions + file-id:
+````json
+1.16.3 / 1.16.4 / 1.16.5: 3336591
+1.15.1 / 1.15.2: 3336589
+1.12.2: 3336587
+````
+
+***
+
+#### Burger Mod 1.5.0
+Changelog:
+````markdown
++ Added Cod Burgers.
++ Added Salmon Burgers.
+````
+
+Available Minecraft versions + file-id:
+````json
+1.16.3 / 1.16.4 / 1.16.5: 3330491
+1.15.1 / 1.15.2: 3330489
+1.12.2: 3330488
+````
+
+***
+
+#### Burger Mod 1.4.1
+Changelog:
+````markdown
++ Added advancements.
+````
+
+Available Minecraft versions + file-id:
+````json
+1.16.3 / 1.16.4 / 1.16.5: 3329228
+1.15.1 / 1.15.2: 3329227
+````
+
+***
+
+#### Burger Mod 1.4.0
+Changelog:
+````markdown
++ Added Chicken Burger
+````
+
+Available Minecraft versions + file-id:
+````json
+1.16.3 / 1.16.4 / 1.16.5: 3325537
+1.15.1 / 1.15.2: 3325535
+1.12.2: 3325531
+````
+
+***
+
+#### Burger Mod 1.3.0
+Changelog:
+````markdown
++ Added Mutton Burger.
++ Added Cheese.
++ Added cheese burger variants for all burgers.
+* Wolfs can now eat Fried Scrambled Egg.
+````
+
+Available Minecraft versions + file-id:
+````json
+1.16.3 / 1.16.4 / 1.16.5: 3319152
+1.15.1 / 1.15.2: 3319149
+1.12.2: 3321691
+````
+
+***
+
+#### Burger Mod 1.2.0
+Changelog:
+````markdown
++ Added Pork Burger.
++ Added Cooked Chicken Nuggets.
+* Scrambled Eggs can now be fried with a smoker or campfire.
+````
+
+Available Minecraft versions + file-id:
+````json
+1.16.3 / 1.16.4 / 1.16.5: 3317764
+1.15.1 / 1.15.2: 3317763
+````
+
+***
+
+#### Burger Mod 1.1.0
+Changelog:
+````markdown
++ Added Dutch translations
++ Added optional support for Catalogue and Configured mod.
+````
+
+Available Minecraft versions + file-id:
+````json
+1.16.3 / 1.16.4 / 1.16.5: 3315350
+1.15.1 / 1.15.2: 3315366
+````
+
+***
+
+#### Burger Mod 1.0.0
+Changelog:
+````markdown
+* Initial release
+````
+
+Available Minecraft versions + file-id:
+````json
+1.16.3 / 1.16.4 / 1.16.5: 3314012
+````

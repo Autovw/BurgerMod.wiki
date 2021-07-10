@@ -135,6 +135,7 @@ Don't want to write these ``.JSON`` files? Use [this generator for crafting reci
 Go back into the ``burgermod`` folder and create a new folder called ``advancements`` inside.
 
 Inside the ``advancements`` folder create a new ``recipes`` folder, and inside ``recipes`` a new folder called ``burgermod``.
+As for Burger Mod 2.3.0+ you do not have to create the ``burgermod`` folder inside ``recipes``.
 
 You can find the files inside this folder [here!](https://github.com/Autovw/BurgerMod/tree/1.16.X-MCP/src/generated/resources/data/burgermod/advancements/recipes/burgermod)
 

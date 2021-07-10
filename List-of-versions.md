@@ -2,6 +2,23 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Burger Mod 2.3.0
+Changelog:
+````markdown
++ Added Config system.
++ Added Effects Config.
+* Updated support for Configured mod.
+* Fixed advancements path.
+* Fixed console error message caused by Cooked Chicken Nuggets.
+````
+
+Available Minecraft versions + file-id:
+````json
+1.16.3 / 1.16.4 / 1.16.5: 3383436
+````
+
+***
+
 #### Burger Mod 2.2.0
 Changelog:
 ````markdown

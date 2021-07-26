@@ -1,5 +1,5 @@
 ### Crafting Recipes
-* Crafting recipes for older versions (1.0.0 - 1.6.0) can be viewed [here!](https://github.com/Autovw/BurgerMod/wiki/Classic-Crafting-Recipes)
+* Crafting recipes for older versions (1.0.0 - 1.7.0) can be viewed [here!](https://github.com/Autovw/BurgerMod/wiki/Classic-Crafting-Recipes)
 
 ###### Burgers with egg
 <img src="https://i.postimg.cc/ydKFV8Hj/recipe-burger.png" alt="Recipe Beef Burger" width="300"/>
@@ -42,10 +42,10 @@ Golden Burgers can also be crafted using Golden Ingots from other mods as long a
 <img src="https://i.postimg.cc/KvVs6V1W/recipe-raw-champignons.png" alt="Recipe Raw Champignons" width="300"/>
 <img src="https://i.postimg.cc/Kj8Hbh76/recipe-cooked-champignons.png" alt="Recipe Cooked Champignons" width="300"/>
 
-Raw Scrambled Egg and Raw Champignons can also be fried/cooked using a Smoker or Campfire! (1.15+)
+Raw Scrambled Egg and Raw Champignons can also be fried/cooked using a Smoker or Campfire! (1.14+)
 
 ###### Other foods
 <img src="https://i.postimg.cc/2jT7hjRc/recipe-cooked-chicken-nugget.png" alt="Recipe Cheese" width="300"/>
 <img src="https://i.postimg.cc/1X7Y57Jf/recipe-fries.png" alt="Recipe Fries" width="300"/>
 
-#### Updated as of Burger Mod 2.2.0
+#### Updated as of Burger Mod 2.3.0

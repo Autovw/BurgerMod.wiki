@@ -1,4 +1,4 @@
-### Crafting Recipes as of version 1.6.0!
+### Crafting Recipes as of version 1.7.0!
 ###### Burgers with egg
 <img src="https://i.postimg.cc/ydKFV8Hj/recipe-burger.png" alt="Recipe Beef Burger" width="300"/> <img src="https://i.postimg.cc/yYQsSR8f/recipe-pork-burger.png" alt="Recipe Pork Burger" width="300"/> <img src="https://i.postimg.cc/C53f9WYR/recipe-mutton-burger.png" alt="Recipe Mutton Burger" width="300"/> <img src="https://i.postimg.cc/9QwqMG2h/recipe-chicken-burger.png" alt="Recipe Chicken Burger" width="300"/> <img src="https://i.postimg.cc/W4TgksJs/recipe-cod-burger.png" alt="Recipe Cod Burger" width="300"/> <img src="https://i.postimg.cc/Mpkyz76M/recipe-salmon-burger.png" alt="Recipe Salmon Burger" width="300"/>
 
@@ -13,6 +13,7 @@
 
 ###### Other foods
 <img src="https://i.postimg.cc/2jT7hjRc/recipe-cooked-chicken-nugget.png" alt="Recipe Cheese" width="300"/>
+<img src="https://i.postimg.cc/1X7Y57Jf/recipe-fries.png" alt="Recipe Fries" width="300"/>
 
 
-#### Updated as of Burger Mod 1.6.0
+#### Updated as of Burger Mod 1.7.0

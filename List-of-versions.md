@@ -64,6 +64,29 @@ Available Minecraft versions + file-id:
 
 ***
 
+#### Burger Mod 1.7.0
+Changelog:
+````markdown
++ ⬇️ Backported Burger Mod to 1.14.4.
++ ⬇️ Backported Fries food from 2.0.0+.
++ ⬇️ Backported Forge tags from 2.0.0+. (1.14+)
++ 🎨 Updated banner.
+* 🐛 Fixed console error caused by cooked chicken nuggets. (1.14+)
+* 🐛 Fixed the datapack location. (1.14+)
+* 🔥 Dropped support for 1.15.1. (1.15.X)
+````
+
+Available Minecraft versions + file-id:
+````json
+1.15.2: 3401819
+1.14.4: 3401818
+1.12.2: 3401816
+````
+
+**Note: This is considered to be the final update for legacy Burger Mod versions. Update to Burger Mod 2.0.0+ for support and new content!**
+
+***
+
 #### Burger Mod 1.6.0
 Changelog:
 ````markdown

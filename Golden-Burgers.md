@@ -13,6 +13,10 @@ Golden Burgers were added in Burger Mod version 2.2.0.
 The crafting recipe of a Golden Burger is similar to the crafting recipe of a Golden Apple.
 For example, to craft a Golden Pork Burger you will need 8 Gold Ingots, and a Pork Burger with Egg, Cheese or Champignon!
 
+### Configuration
+As of version 2.3.0 it is possible to edit the effect durations and amplifiers using the configuration file.
+The configuration file, which is called ``burgermod-common.toml`` can be found in ``.minecraft\config`` client-side and inside the ``config`` folder server-side.
+
 ### Golden Burgers vs Golden Apples
 The biggest difference between Golden Burgers and Golden Apples is Food points. Golden Burgers provide more Food points than Golden Apples.
 Most Golden Burgers also provide a little more saturation, but, Golden Burgers will give 50% less Absorption than Golden Apples.

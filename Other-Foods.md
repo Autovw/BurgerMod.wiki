@@ -1,4 +1,4 @@
-The Burger Mod also adds in other types of foods:
+### 🍟 The Burger Mod also adds in other types of foods:
 * Cooked Chicken Nugget
 * Fries
 * Hotdog
@@ -10,6 +10,7 @@ Fries can be crafted from Baked Potatoes.
 
 Hotdogs can be crafted from Steak, Cooked Porkchop, Cooked Chicken Nugget and Bread and can also be given to a wolf.
 
+### 🔨 Crafting recipes
 For crafting recipes see: [Crafting Recipes](https://github.com/Autovw/BurgerMod/wiki/Crafting-Recipes)
 
 ***

@@ -1,24 +1,26 @@
-As of version 2.2.0 the Burger Mods adds in these burgers:
+### 🍔 As of the latest version, Burger Mod adds in these burgers:
 
-Meat Burgers:
+### 🍗 Meat Burgers:
 * Beef Burger
 * Pork Burger
 * Mutton Burger
 * Chicken Burger
 
-Fish Burgers:
+### 🐟 Fish Burgers:
 * Salmon Burger
 * Cod Burger
 
-Every burger comes in 3 variants: (See [Ingredients](https://github.com/Autovw/BurgerMod/wiki/Ingredients) for more information!)
+### 🍔 Every burger comes in 3 variants: (See [Ingredients](https://github.com/Autovw/BurgerMod/wiki/Ingredients) for more information!)
 * Scrambled Egg variant
 * Cheese variant
 * Champignons variant
 
-Both variants give the same hunger & saturation.
+_All 3 burger variants give the same hunger & saturation._
 
-All Burgers come also in a [Golden Burger](https://github.com/Autovw/BurgerMod/wiki/Golden-Burgers) variant, read more about [Golden Burgers here](https://github.com/Autovw/BurgerMod/wiki/Golden-Burgers)!
+### 🍔 Golden Burgers
+Every burgers comes also in a [Golden Burger](https://github.com/Autovw/BurgerMod/wiki/Golden-Burgers) variant, read more about [Golden Burgers here](https://github.com/Autovw/BurgerMod/wiki/Golden-Burgers)!
 
+### 🔨 Crafting recipes
 For crafting recipes see: [Crafting Recipes](https://github.com/Autovw/BurgerMod/wiki/Crafting-Recipes)
 
 ***

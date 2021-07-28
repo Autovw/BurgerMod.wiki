@@ -2,6 +2,23 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Burger Mod 2.4.0
+Changelog:
+````markdown
++ ✨ Added Hotdog food!
++ ⚡ Improved cheese crafting recipe.
++ ⚡ Improved tags system to allow for better cross-mod compatibility.
+* 🐛 Fixed the datapack location.
+````
+
+Available Minecraft versions + file-id:
+````json
+1.17.1: 3403863
+1.16.3 / 1.16.4 / 1.16.5: 3403862
+````
+
+***
+
 #### Burger Mod 2.3.0
 Changelog:
 ````markdown

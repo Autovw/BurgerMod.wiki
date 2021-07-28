@@ -1,3 +1,5 @@
+#### ! Note: This page is slightly outdated.
+
 ### Creating a Datapack for the Burger Mod.
 
 When I first started developing the Burger Mod I wanted the mod to support datapacks.

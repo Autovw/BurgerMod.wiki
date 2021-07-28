@@ -11,6 +11,11 @@ Fried Scrambled Egg can be used as an ingredient to craft an Egg Burger. Fried S
 
 Cheese can be used as an ingredient to craft a Cheese Burger.
 
+### 🔧 Configuration
+As of version 2.3.0 it is possible to edit the effect durations and amplifiers using the configuration file.
+The configuration file, which is called ``burgermod-common.toml`` can be found in ``.minecraft\config`` client-side and inside the ``config`` folder server-side.
+
+### 🔨 Crafting recipes
 For crafting recipes see: [Crafting Recipes](https://github.com/Autovw/BurgerMod/wiki/Crafting-Recipes)
 
 ***

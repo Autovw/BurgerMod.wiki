@@ -1,4 +1,4 @@
-The Burger Mod adds in ingredients needed to different types of [Burgers](https://github.com/Autovw/BurgerMod/wiki/Burgers):
+### 🍳 The Burger Mod adds in ingredients required for crafting different types of [Burgers](https://github.com/Autovw/BurgerMod/wiki/Burgers):
 * Raw Scrambled Egg
 * Fried Scrambled Egg
 * Raw Champignons

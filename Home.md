@@ -33,3 +33,5 @@ Select pages in the sidebar of the Wiki.
 
 ##### Recommended mods
 [Just Enough Items (JEI) (CurseForge)](https://www.curseforge.com/minecraft/mc-mods/jei)
+
+[Appleskin (CurseForge)](https://www.curseforge.com/minecraft/mc-mods/appleskin)

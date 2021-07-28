@@ -38,7 +38,7 @@ Golden Burgers can also be crafted using Golden Ingots from other mods as long a
 ###### Ingredients
 <img src="https://i.postimg.cc/FRx01XF4/recipe-scrambled-egg.png" alt="Recipe Scrambled Egg" width="300"/>
 <img src="https://i.postimg.cc/1X5wq74N/recipe-fried-scrambled-egg.png" alt="Recipe Fried Scrambled Egg" width="300"/>
-<img src="https://i.postimg.cc/gjXZSY99/recipe-cheese.png" alt="Recipe Cheese" width="300"/>
+<img src="https://media.giphy.com/media/EHKigHFN2NZCX8N0WI/giphy.gif" alt="Recipe Cheese" width="300"/>
 <img src="https://i.postimg.cc/KvVs6V1W/recipe-raw-champignons.png" alt="Recipe Raw Champignons" width="300"/>
 <img src="https://i.postimg.cc/Kj8Hbh76/recipe-cooked-champignons.png" alt="Recipe Cooked Champignons" width="300"/>
 
@@ -47,5 +47,6 @@ Raw Scrambled Egg and Raw Champignons can also be fried/cooked using a Smoker or
 ###### Other foods
 <img src="https://i.postimg.cc/2jT7hjRc/recipe-cooked-chicken-nugget.png" alt="Recipe Cheese" width="300"/>
 <img src="https://i.postimg.cc/1X7Y57Jf/recipe-fries.png" alt="Recipe Fries" width="300"/>
+<img src="https://i.postimg.cc/13tnX6kg/recipe-hotdog.png" alt="Recipe Hotdog" width="300"/>
 
-#### Updated as of Burger Mod 2.3.0
+#### Updated as of Burger Mod 2.4.0

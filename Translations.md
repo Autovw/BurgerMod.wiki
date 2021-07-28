@@ -14,6 +14,8 @@ Make sure your translation matches the correct ID. These ID's can be found [here
 The translations in the mod are stored in: ``resources/assets/burgermod/lang/``
 
 This is the ``en_us.json`` language file as of version 2.0.0:
+_Do not use as template, as it is outdated.
+Most recent version can be found [here](https://github.com/Autovw/BurgerMod/tree/1.16.X/src/main/resources/assets/burgermod/lang)!_
 ```json
 {
   "item.burgermod.beef_burger": "Beef Burger with Egg",
@@ -52,7 +54,5 @@ This is the ``en_us.json`` language file as of version 2.0.0:
 ```
 
 You are free to use this example as a template for your translation!
-
-The most recent version of this file can be found [here!](https://github.com/Autovw/BurgerMod/blob/1.16.X-MCP/src/main/resources/assets/burgermod/lang/en_us.json)
 
 In order for your translation to be featured in the Burger Mod you can [create a Pull Request](https://github.com/Autovw/BurgerMod/pulls/new) here on GitHub!

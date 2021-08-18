@@ -23,7 +23,7 @@ dependencies {
     // 1.12.X - 1.16.X
     compile fg.deobf('curse.maven:burgermod-483758:<file_id>')
     // 1.17.X+
-    runtimeOnly fg.deobf('curse.maven:burgermod-483758:<file_id>')
+    implementation fg.deobf('curse.maven:burgermod-483758:<file_id>')
 }
 ```
 
@@ -39,7 +39,7 @@ When creating an add-on for the Burger Mod you will also need to add some code t
     modId="burgermod"
     mandatory=true #or false
     #minimum and maximum version of the Burger Mod needed.
-    versionRange="[2.0.0,)"
+    versionRange="[2.3.0,)"
     #if you want the Burger Mod to be loaded before/after your mod change "NONE" to "BEFORE" or "AFTER"
     ordering="NONE"
     side="BOTH"

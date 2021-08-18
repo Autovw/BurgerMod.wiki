@@ -11,7 +11,7 @@ repositories {
     }
 }
 
-// file_id
+// <file_id>
 // 2.4.0-1.17.1: 3403863
 // 2.4.0-1.16.5: 3403862 (Uses Official Mojang Mappings)
 // 1.6.0-1.16.4: 3336591 (Uses MCP Mappings)

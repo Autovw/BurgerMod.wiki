@@ -20,9 +20,9 @@ repositories {
 // 1.7.0-1.12.2: 3401816
 
 dependencies {
-    // 1.12.X - 1.16.X
+    // 1.12.X - 1.16.X (ForgeGradle 3 / 4)
     compile fg.deobf('curse.maven:burgermod-483758:<file_id>')
-    // 1.17.X+
+    // 1.17.X+ (ForgeGradle 5+)
     implementation fg.deobf('curse.maven:burgermod-483758:<file_id>')
 }
 ```

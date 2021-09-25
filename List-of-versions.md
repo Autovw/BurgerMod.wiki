@@ -2,6 +2,23 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Burger Mod 2.5.0
+Changelog:
+````markdown
++ ✨ Added Sweet Berry Tart
++ ⚡ Improved the effects configuration
++ ⚡ Improved tags
++ ⚡ Golden Burgers now have a rarity set on them
+````
+
+Available Minecraft versions + file-id:
+````json
+1.17.1: 3470893
+1.16.3 / 1.16.4 / 1.16.5: 3470892
+````
+
+***
+
 #### Burger Mod 2.4.0
 Changelog:
 ````markdown

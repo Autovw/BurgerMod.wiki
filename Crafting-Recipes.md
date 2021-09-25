@@ -48,5 +48,6 @@ Raw Scrambled Egg and Raw Champignons can also be fried/cooked using a Smoker or
 <img src="https://i.postimg.cc/2jT7hjRc/recipe-cooked-chicken-nugget.png" alt="Recipe Cheese" width="300"/>
 <img src="https://i.postimg.cc/1X7Y57Jf/recipe-fries.png" alt="Recipe Fries" width="300"/>
 <img src="https://i.postimg.cc/13tnX6kg/recipe-hotdog.png" alt="Recipe Hotdog" width="300"/>
+<img src="https://i.postimg.cc/sXpLVzcZ/recipe-sweet-berry-tart.png" alt="Recipe Sweet Berry Tart" width="300"/>
 
-#### Updated as of Burger Mod 2.4.0
+#### Updated as of Burger Mod 2.5.0

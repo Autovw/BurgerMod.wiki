@@ -12,17 +12,16 @@ repositories {
 }
 
 // <file_id>
-// 2.5.0-1.17.1: 3470893
-// 2.5.0-1.16.5: 3470892 (Uses Official Mojang Mappings)
+// 2.6.0-1.17.1: 3524403
+// 2.6.0-1.16.5: 3524402 (Uses Official Mojang Mappings)
 // 1.6.0-1.16.4: 3336591 (Uses MCP Mappings)
 // 1.7.0-1.15.2: 3401819
 // 1.7.0-1.14.4: 3401818
 // 1.7.0-1.12.2: 3401816
 
 dependencies {
-    // 1.12.X - 1.16.X (ForgeGradle 3 / 4)
-    compile fg.deobf('curse.maven:burgermod-483758:<file_id>')
-    // 1.17.X+ (ForgeGradle 5+)
+    /* Minecraft dependency here! */
+
     implementation fg.deobf('curse.maven:burgermod-483758:<file_id>')
 }
 ```

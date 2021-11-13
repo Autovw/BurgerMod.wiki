@@ -2,6 +2,24 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Burger Mod 2.6.0
+Changelog:
+````markdown
++ ✨ Added some advancements
++ 🎨 Updated banner (decreases file size by a lot)
++ ⚡ General code improvements
+* 🐛 Fixed rarity not being set on Golden Burgers (1.17.X)
+* 🐛 Fixed typos in the mod's datapack
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.17.1": 3524403
+"1.16.3 / 1.16.4 / 1.16.5": 3524402
+````
+
+***
+
 #### Burger Mod 2.5.0
 Changelog:
 ````markdown

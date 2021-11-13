@@ -1,4 +1,4 @@
-![Banner](https://i.postimg.cc/xdPcMj9W/background-burgermod-2-0-bricks.png)
+![Banner](https://i.postimg.cc/7hLnN1WK/Burger-Mod-Banner.png)
 
 # Welcome to the official Burger Mod Wiki!
 

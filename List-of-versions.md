@@ -14,6 +14,7 @@ Changelog:
 
 Available Minecraft versions + file-id:
 ````json
+"1.18": 3542179
 "1.17.1": 3524403
 "1.16.3 / 1.16.4 / 1.16.5": 3524402
 ````

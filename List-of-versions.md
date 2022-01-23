@@ -135,13 +135,13 @@ Changelog:
 
 Available Minecraft versions + file-id:
 ````json
-1.15.2: 3401819
-1.14.4: 3401818
-1.12.2: 3401816
-1.11.2: 3620405
-1.10.2: 3620404
-1.8.9:  3620403
-1.7.10: 3620402
+"1.15.2": 3401819
+"1.14.4": 3401818
+"1.12.2": 3401816
+"1.11.2": 3620405
+"1.10.2": 3620404
+"1.8.9":  3620403
+"1.7.10": 3620402
 ````
 
 **Note: This is considered to be the final update for legacy Burger Mod versions. Update to Burger Mod 2.0.0+ for support and new content!**

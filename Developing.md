@@ -12,13 +12,10 @@ repositories {
 }
 
 // <file_id>
-// 2.6.0-1.18: 3542179
+// 2.6.0-1.18:   3542179
 // 2.6.0-1.17.1: 3524403
-// 2.6.0-1.16.5: 3524402 (Uses Official Mojang Mappings)
-// 1.6.0-1.16.4: 3336591 (Uses MCP Mappings)
-// 1.7.0-1.15.2: 3401819
-// 1.7.0-1.14.4: 3401818
-// 1.7.0-1.12.2: 3401816
+// 2.6.0-1.16.5: 3524402
+// It is recommended not to use legacy versions for development! (Minecraft 1.15.x and older)
 
 dependencies {
     /* Minecraft dependency here! */

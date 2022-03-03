@@ -16,6 +16,10 @@ Select pages in the sidebar of the Wiki.
 |[1.15.1](https://www.curseforge.com/minecraft/mc-mods/autovws-burger-mod/files/all?filter-game-version=2020709689%3A7675) / [1.15.2](https://www.curseforge.com/minecraft/mc-mods/autovws-burger-mod/files/all?filter-game-version=2020709689%3A7722)|
 |[1.14.4](https://www.curseforge.com/minecraft/mc-mods/autovws-burger-mod/files/all?filter-status=1&filter-game-version=2020709689%3A7469)|
 |[1.12.2](https://www.curseforge.com/minecraft/mc-mods/autovws-burger-mod/files/all?filter-game-version=2020709689%3A6756)|
+|[1.11.2](https://www.curseforge.com/minecraft/mc-mods/autovws-burger-mod/files/all?filter-game-version=2020709689%3A6452)|
+|[1.10.2](https://www.curseforge.com/minecraft/mc-mods/autovws-burger-mod/files/all?filter-game-version=2020709689%3A6170)|
+|[1.8.9](https://www.curseforge.com/minecraft/mc-mods/autovws-burger-mod/files/all?filter-game-version=2020709689%3A5806)|
+|[1.7.10](https://www.curseforge.com/minecraft/mc-mods/autovws-burger-mod/files/all?filter-game-version=2020709689%3A4449)|
 
 
 ###### Note: Burger Mod is Forge only and I have no plans on bringing it to Fabric.

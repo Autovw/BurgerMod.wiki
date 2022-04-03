@@ -2,6 +2,26 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Burger Mod 2.7.0
+Changelog:
+````markdown
++ ⬆️ Updated to Forge 1.18.2
++ ✨ Added Enchanted Golden Burger
++ ✨ Items from this mod now generate as chest loot
++ ✨ Moved json files to a data generator
++ ⚡ Improved creative tab
++ 🇷🇺 Added ru_ru translation (Thanks Slavik.art)
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.18.2": 3728601
+"1.18.1": 3728600
+"1.16.5": 3728599
+````
+
+***
+
 #### Burger Mod 2.6.0
 Changelog:
 ````markdown
@@ -14,7 +34,7 @@ Changelog:
 
 Available Minecraft versions + file-id:
 ````json
-"1.18 / 1.18.1": 3542179
+"1.18 / 1.18.1 / 1.18.2": 3542179
 "1.17.1": 3524403
 "1.16.3 / 1.16.4 / 1.16.5": 3524402
 ````

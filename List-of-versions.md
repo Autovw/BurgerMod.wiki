@@ -2,6 +2,29 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Burger Mod 2.8.0
+Changelog:
+````markdown
++ ✨ Added Golden Chicken Burger to Bastion Hoglin Stable chest
++ ✨ Added Enchanted Golden Burger to Ancient City chest (1.19)
++ ✨ Added new LootAdditionModifier, deprecated old modifiers (1.19)
++ ✨ Moved advancements to data generator
++ ⚡ Increased chance of of Enchanted Golden Burger generating
++ 🇩🇪 Added de_de translation (Thanks DancerVlt69)
+* 🐛 Fixed loot modifiers not injecting loot (1.19)
+* 🐛 Fixed loot modifiers always generating one additional item (1.19)
+* 🐛 Fixed pack format issues (1.18.2)
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19": 3847242
+"1.18.2": 3847241
+"1.16.5": 3847239
+````
+
+***
+
 #### Burger Mod 2.7.0
 Changelog:
 ````markdown

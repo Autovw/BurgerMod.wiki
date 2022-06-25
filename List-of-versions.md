@@ -5,6 +5,7 @@ _Listed from the newest version to the oldest version_
 #### Burger Mod 2.7.0
 Changelog:
 ````markdown
++ ⬆️ Updated to Minecraft 1.19
 + ⬆️ Updated to Forge 1.18.2
 + ✨ Added Enchanted Golden Burger
 + ✨ Items from this mod now generate as chest loot
@@ -15,6 +16,7 @@ Changelog:
 
 Available Minecraft versions + file-id:
 ````json
+"1.19": 3822904
 "1.18.2": 3728601
 "1.18.1": 3728600
 "1.16.5": 3728599

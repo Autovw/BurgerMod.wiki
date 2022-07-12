@@ -2,6 +2,22 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Burger Mod 2.9.0
+Changelog:
+````markdown
++ ✨ Added config option to disable chest loot entirely
++ ⚡ Updated loot modifier(s) to new system
+* 🐛 Fixed crashes on Forge 41.0.94
+* 🔥 Removed deprecated loot modifiers
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19": 3871978
+````
+
+***
+
 #### Burger Mod 2.8.0
 Changelog:
 ````markdown

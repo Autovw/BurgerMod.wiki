@@ -8,6 +8,7 @@ Everything you need to know
   * [Golden Burgers](https://github.com/Autovw/BurgerMod/wiki/Golden-Burgers)
 * [Ingredients](https://github.com/Autovw/BurgerMod/wiki/Ingredients)
 * [Other Foods](https://github.com/Autovw/BurgerMod/wiki/Other-Foods)
+* [Chest Loot](https://github.com/Autovw/BurgerMod/wiki/Chest-Loot)
 
 Development
 * [Datapack](https://github.com/Autovw/BurgerMod/wiki/Datapack)

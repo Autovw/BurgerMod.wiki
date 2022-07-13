@@ -23,7 +23,7 @@ Select pages in the sidebar of the Wiki.
 |[1.7.10](https://www.curseforge.com/minecraft/mc-mods/autovws-burger-mod/files/all?filter-game-version=2020709689%3A4449)|
 
 
-###### Note: Burger Mod is Forge only and I have no plans on bringing it to Fabric.
+###### Note: Burger Mod is a Forge mod, but a community member made an [unoffical Fabric port](https://www.curseforge.com/minecraft/mc-mods/burger-mod-fabricated) (with permission)
 
 ![Break](https://i.postimg.cc/J0dGdpgm/break.png)
 ### 💾 Official download sources:

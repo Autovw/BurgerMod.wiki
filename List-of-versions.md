@@ -2,6 +2,34 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Burger Mod 2.9.2
+Changelog:
+````markdown
+* ⬆️ Update to Minecraft 1.19.3
+* ⚡ Internal code changes
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19.3": 4153768
+````
+
+***
+
+#### Burger Mod 2.9.1
+Changelog:
+````markdown
++ ⬆️ Updated to Minecraft 1.19.2
+* 🐛 Fixed typo in de_de translation
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19.2": 3920950
+````
+
+***
+
 #### Burger Mod 2.9.0
 Changelog:
 ````markdown
@@ -9,10 +37,13 @@ Changelog:
 + ⚡ Updated loot modifier(s) to new system
 * 🐛 Fixed crashes on Forge 41.0.94
 * 🔥 Removed deprecated loot modifiers
+
++ ⬆️ Updated to Minecraft 1.19.1 (1.19.1)
 ````
 
 Available Minecraft versions + file-id:
 ````json
+"1.19.1": 3903557
 "1.19": 3871978
 ````
 

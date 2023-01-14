@@ -2,6 +2,20 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Burger Mod 2.9.3
+Changelog:
+````markdown
+* 🐛 Fix issues caused by data generator on Forge 44.0.36+
+* 📦 Fix incorrect pack format
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19.3": 4332512
+````
+
+***
+
 #### Burger Mod 2.9.2
 Changelog:
 ````markdown

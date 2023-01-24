@@ -2,6 +2,19 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Burger Mod 2.9.4
+Changelog:
+````markdown
+* 🐛 Fix item textures not loading
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19.3": 4362797
+````
+
+***
+
 #### Burger Mod 2.9.3
 Changelog:
 ````markdown

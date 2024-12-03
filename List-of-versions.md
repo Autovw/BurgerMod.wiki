@@ -2,15 +2,125 @@
 
 _Listed from the newest version to the oldest version_
 
-#### Burger Mod 2.9.4
+#### Burger Mod 2.10.1
 Changelog:
 ````markdown
-* 🐛 Fix item textures not loading
+⚡ Simplify loot drop chances
+⚡ Provide translation keys for config entries
+⚡ Update translation files with new entries
+⚡ Use default config screen when Configured is not present (NeoForge)
+🐛 Fix scrambled eggs recipe not working (1.21.3 Forge)
+🔥 Removed leftover Forge tags (1.21.3 Forge)
 ````
 
 Available Minecraft versions + file-id:
 ````json
-"1.19.3": 4362797
+{
+  "forge": {
+    "1.21.3": 5958738,
+    "1.21.1": 5958736
+  },
+  "neoforge": {
+    "1.21.3": 5958739,
+    "1.21.1": 5958737
+  }
+}
+````
+
+***
+
+#### Burger Mod 2.10.0
+Changelog:
+````markdown
+⬆️ Update mod to Minecraft 1.21.3
+✨ NeoForge support
+✨ Ability to modify chest loot modifiers through data packs
+✨ New advancement for obtaining Enchanted Golden Burger
+✨ New advancement for obtaining Fries
+✨ Loot items have been added to chests of trial chambers
+⚡ Various internal improvements
+🔥 Effects config has been removed
+🇬🇧 Add en_gb translation
+🇳🇱 Update nl_nl translation
+````
+
+Available Minecraft versions + file-id:
+````json
+{
+  "forge": {
+    "1.21.3": 5872198,
+    "1.21.1": 5761588
+  },
+  "neoforge": {
+    "1.21.3": 5872199,
+    "1.21.1": 5761589
+  }
+}
+````
+
+***
+
+#### Burger Mod 2.9.6
+Changelog:
+````markdown
+⬆️ Update mod to Minecraft 1.21.1
+🌐 Add ko_kr.json (Thanks smoong951)
+````
+
+Available Minecraft versions + file-id:
+````json
+{
+  "forge": {
+    "1.21.1": 5610761
+  }
+}
+````
+
+***
+
+#### Burger Mod 2.9.5
+Changelog:
+````markdown
+⬆️ Update mod to Minecraft 1.21
+🌐 Add zh_cn.json (Thanks Mranco)
+````
+
+Available Minecraft versions + file-id:
+````json
+{
+  "forge": {
+    "1.21": 5479341
+  }
+}
+````
+
+***
+
+#### Burger Mod 2.9.4
+Changelog:
+````markdown
+⬆️ Update mod to Minecraft 1.20.6
+⬆️ Update mod to Minecraft 1.20.4
+⬆️ Update mod to Minecraft 1.20.2
+⬆️ Update mod to Minecraft 1.20.1
+⬆️ Update mod to Minecraft 1.20
+* ⬆️ Updated mod to Minecraft 1.19.4
+* 🐛 Fix item textures not loading (1.19.3)
+````
+
+Available Minecraft versions + file-id:
+````json
+{
+  "forge": {
+    "1.20.6": 5314841,
+    "1.20.4": 4946545,
+    "1.20.2": 4770207,
+    "1.20.1": 4584631,
+    "1.20": 4574077,
+    "1.19.4": 4438701,
+    "1.19.3": 4362797
+  }
+}
 ````
 
 ***

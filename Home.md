@@ -2,9 +2,8 @@
 
 # Welcome to the official Burger Mod Wiki!
 
-Read everything you need to know about the Burger Mod here!
-
-Select pages in the sidebar of the Wiki.
+This wiki contains information on everything added by Burger Mod.
+Start reading by selecting a page from the sidebar!
 
 ![Break](https://i.postimg.cc/J0dGdpgm/break.png)
 
@@ -51,7 +50,7 @@ Select pages in the sidebar of the Wiki.
 
 ![Break](https://i.postimg.cc/J0dGdpgm/break.png)
 ### 💾 Official download sources:
-##### These are te only official download sources, do _not_ trust any other download sources.
+##### These are te only official download sources, do _not_ trust any other download source(s)!
 * #### [CurseForge | Burger Mod](https://www.curseforge.com/minecraft/mc-mods/autovws-burger-mod)
 * #### [Modrinth | Burger Mod](https://modrinth.com/mod/burger-mod)
 * #### [GitHub | Burger Mod](https://github.com/Autovw/BurgerMod/releases)
@@ -66,3 +65,7 @@ Select pages in the sidebar of the Wiki.
 * [Modrinth | Just Enough Items (JEI)](https://modrinth.com/mod/jei)
 * [CurseForge | Appleskin](https://www.curseforge.com/minecraft/mc-mods/appleskin)
 * [Modrinth | Appleskin](https://modrinth.com/mod/appleskin)
+
+***
+
+> This page was last updated on 3 Dec 2024. The latest version as of writing is **2.10.1**.

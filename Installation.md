@@ -1,20 +1,30 @@
-The Burger Mod needs to be installed like any other Minecraft mod.
+Burger Mod is a mod for Minecraft: Java Edition. Mods require a modloader in order to function.
 
-###### Note: Mods only work on the Java Edition of Minecraft!
+### Step 1:
+* Download **Burger Mod** for the version of Minecraft you want to play on. You can find...
+  * **NeoForge** versions [here!](https://www.curseforge.com/minecraft/mc-mods/autovws-burger-mod/files/all?gameVersionTypeId=6)
+  * **Forge** versions [here!](https://www.curseforge.com/minecraft/mc-mods/autovws-burger-mod/files/all?gameVersionTypeId=1)
 
-Step 1:
-* [Download](https://www.curseforge.com/minecraft/mc-mods/autovws-burger-mod/files) the Burger Mod for the version of Minecraft you want to play on.
+### Step 2:
+* Download the modloader you want to use, and run the downloaded installer.
+  * [Download NeoForge here!](https://projects.neoforged.net/neoforged/neoforge)
+  * [Download Forge here!](https://files.minecraftforge.net/net/minecraftforge/forge/)
+* After installing the modloader, go to the Minecraft Launcher and launch the game using the profile added by the modloader. Run the newly created profile at least once to generate the ``mods`` folder.
 
-Step 2:
-* [Download](https://files.minecraftforge.net/net/minecraftforge/forge/) and install Forge (double-click the ``.jar``) for the version of Minecraft you wan't to play on. After you've installed Forge, go to the Minecraft Launcher and launch the game using a Forge profile. Run Minecraft with Forge atleast once to generate the ``mods`` folder.
+### Step 3:
+* Place the ``burgermod-{mod_loader}-{mod_version}-{mc_version}.jar`` in your mods folder. The mods folder can be found in the following place(s):
+  * Windows: ``C:\Users\user\AppData\Roaming\.minecraft\mods``
+  * MacOS: ``~/Library/Application Support/minecraft/mods``
+  * Linux: ``/home/user/.minecraft/mods``
 
-Step 3:
-* Place the ``burgermod-{mod_version}-{mc_version}.jar`` in your mods folder. The mods folder can be found here: ``C:\Users\{USER}\AppData\Roaming\.minecraft\mods`` 
+### Step 4:
+* Launch the game! Make sure you launch the game with the correct profile/installation. And have fun!
 
-Step 4:
-* Launch the game! Make sure you launch the game with the correct Forge profile/installation. And have fun!
+### Step 5: (optional)
+* Download [Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei) to view all crafting recipes in the game. The crafting recipes added by Burger Mod can also be found [here!](https://github.com/Autovw/BurgerMod/wiki/Crafting-Recipes)
+* Download [Catalogue](https://www.curseforge.com/minecraft/mc-mods/catalogue) for a better looking mod menu!
+* Download [Configured](https://www.curseforge.com/minecraft/mc-mods/configured) to make editing configs easier.
 
-Step 5: (optional)
-* Install [Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei/files) to view all the crafting recipes in the game. The crafting recipes of the Burger Mod can also be found [here!](https://github.com/Autovw/BurgerMod/wiki/Crafting-Recipes)
-* Install [Catalogue](https://www.curseforge.com/minecraft/mc-mods/catalogue/files) for a better looking mod menu!
-* Install [Configured](https://www.curseforge.com/minecraft/mc-mods/configured) to make editing configs way easier.
+***
+
+> This page was last updated on 3 Dec 2024. The latest version as of writing is **2.10.1**.

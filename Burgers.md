@@ -1,4 +1,4 @@
-### 🍔 As of the latest version, Burger Mod adds in these burgers:
+### 🍔 Burger Mod several types of burgers, such as...
 
 ### 🍗 Meat Burgers:
 * Beef Burger
@@ -10,15 +10,16 @@
 * Salmon Burger
 * Cod Burger
 
-### 🍔 Every burger comes in 3 variants: (See [Ingredients](https://github.com/Autovw/BurgerMod/wiki/Ingredients) for more information!)
+### 🍔 Every burger comes in 3 variants:
 * Scrambled Egg variant
 * Cheese variant
 * Champignons variant
 
-_All 3 burger variants give the same hunger & saturation._
+> All 3 burger variants give the same hunger & saturation.
+> See [Ingredients](https://github.com/Autovw/BurgerMod/wiki/Ingredients) for more information!
 
 ### 🍔 Golden Burgers
-Every burgers comes also in a [Golden Burger](https://github.com/Autovw/BurgerMod/wiki/Golden-Burgers) variant, read more about [Golden Burgers here](https://github.com/Autovw/BurgerMod/wiki/Golden-Burgers)!
+Burgers are also available in a [Golden Burger](https://github.com/Autovw/BurgerMod/wiki/Golden-Burgers) variant, read more about [Golden Burgers here!](https://github.com/Autovw/BurgerMod/wiki/Golden-Burgers)
 
 ### 🔨 Crafting recipes
 For crafting recipes see: [Crafting Recipes](https://github.com/Autovw/BurgerMod/wiki/Crafting-Recipes)
@@ -47,3 +48,7 @@ Advanced list of Burgers:
 |Cod Burger with Egg            |cod_burger               |![Cod Burger](https://i.postimg.cc/jS1CCqk5/cod-burger.png)                |7          |1.6             |None     |
 |Cod Burger with Cheese         |cod_cheese_burger        |![Cod Cheese Burger](https://i.postimg.cc/pTbTYGvM/cod-cheese-burger.png)  |7          |1.6             |None     |
 |Cod Burger with Champignons    |cod_champignon_burger    |![Cod Champ Burger](https://i.postimg.cc/8PC5YDtd/cod-champignon-burger.png)|7         |1.6             |None     |
+
+***
+
+> This page was last updated on 3 Dec 2024. The latest version as of writing is **2.10.1**.

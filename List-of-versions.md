@@ -2,6 +2,27 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Burger Mod 2.10.2
+Changelog:
+````markdown
+⬆️ Update mod to Minecraft 1.21.4
+🐛 Fix Enchanted Golden Burger using Golden Burger regeneration effect
+````
+
+Available Minecraft versions + file-id:
+````json
+{
+  "forge": {
+    "1.21.4": 6033206
+  },
+  "neoforge": {
+    "1.21.4": 6033207
+  }
+}
+````
+
+***
+
 #### Burger Mod 2.10.1
 Changelog:
 ````markdown
